@@ -24,7 +24,7 @@
       
 ----
      
-**Var:  함수레벨 스코프 (function level scope)**
+**📌Var:  함수레벨 스코프 (function level scope)**
       
 ![image](https://user-images.githubusercontent.com/102947585/208714263-7417098a-69b6-4d25-927e-254d4ccc7c39.png)
 
@@ -32,7 +32,7 @@
      
 <br><br>
      
-**let / const: 블록레벨 스코프 (block level scope)**
+**📌let / const: 블록레벨 스코프 (block level scope)**
 
 ![image](https://user-images.githubusercontent.com/102947585/208714498-8b268713-476a-4ea9-a71c-e60161af4fda.png)
 
@@ -57,7 +57,7 @@ var, let, const 는  javascript의 변수선언 방식이다.
 
 <br><br>
 
-**var 선언문 호이스팅**
+**📌var 선언문 호이스팅**
 
 ![image](https://user-images.githubusercontent.com/102947585/208723979-b8e47c62-d18b-4c07-92c3-5b8d71e63663.png)
 
@@ -65,7 +65,7 @@ var, let, const 는  javascript의 변수선언 방식이다.
 
 <br><br>
 
-**함수선언문 호이스팅**
+**📌함수선언문 호이스팅**
 
 ![image](https://user-images.githubusercontent.com/102947585/208724408-6e3127bd-591c-4913-b3df-f9ec43f4fb75.png)
 
@@ -74,7 +74,7 @@ var, let, const 는  javascript의 변수선언 방식이다.
 <br><br>
 
 
-**let / const  선언문 호이스팅**
+**📌let / const  선언문 호이스팅**
 
 ![image](https://user-images.githubusercontent.com/102947585/208724502-8be604f7-0cef-4e5f-8b29-648fdf7ef115.png)
 
@@ -87,7 +87,7 @@ var, let, const 는  javascript의 변수선언 방식이다.
 
 <br><br>
 
-**함수표현식 호이스팅**
+**📌함수표현식 호이스팅**
 
 ![image](https://user-images.githubusercontent.com/102947585/208724760-db10bde1-9708-4cbf-945e-36e4d7e5c005.png)
 
